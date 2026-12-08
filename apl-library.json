@@ -1,0 +1,20 @@
+{
+  "name": "flake8_annotations",
+  "package": "flake8-annotations",
+  "version": "1.0.0",
+  "title": "مكتبة flake8_annotations — مكتبة flake8_annotations للغة APL للغة APL",
+  "description": "مكتبة flake8_annotations للغة APL. كلمات عربية للغة APL تلف حزمة flake8_annotations.",
+  "entry": "flake8_annotations_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flake8-annotations"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flake8_annotations"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flake8_annotations"
+}
